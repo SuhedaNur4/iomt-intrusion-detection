@@ -1,0 +1,5 @@
+﻿#,Kontrol,Değer,Durum,Gerekçe
+11,"LR yakınsaması (19 sınıf, Standart)",787 / 1000,Geçti,Yakınsamayan model güvenilir sonuç vermez
+12,"LR yakınsaması (19 sınıf, Dengeli)",923 / 1000,Geçti,Yakınsamayan model güvenilir sonuç vermez
+13,"LR yakınsaması (6 sınıf, Standart)",436 / 1000,Geçti,Yakınsamayan model güvenilir sonuç vermez
+14,"LR yakınsaması (6 sınıf, Dengeli)",554 / 1000,Geçti,Yakınsamayan model güvenilir sonuç vermez

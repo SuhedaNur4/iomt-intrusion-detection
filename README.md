@@ -170,6 +170,7 @@ Training times were measured on a 16-thread CPU with 15 GB RAM. They will differ
 ├── iomt_attack_classification.ipynb   # full pipeline, executed, with outputs
 ├── requirements.txt                   # pinned dependencies
 ├── README.md
+├── LICENSE                            # MIT
 ├── .gitignore                         # excludes Dataset/ and local environment files
 ├── outputs/
 │   ├── figures/                       # 18 figures (PNG, 300 dpi)
@@ -229,3 +230,9 @@ All paths are relative to the notebook. Figures and tables are written to `outpu
 S. Dadkhah, E. C. P. Neto, R. Ferreira, R. C. Molokwu, S. Sadeghi and A. A. Ghorbani, "CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT," *Internet of Things*, vol. 28, 101351, Dec. 2024. https://doi.org/10.1016/j.iot.2024.101351
 
 The dataset is the property of its authors and is not redistributed in this repository. Please refer to the official page for its terms of use.
+
+---
+
+## License
+
+The code, figures and tables in this repository are released under the [MIT License](LICENSE). The CICIoMT2024 dataset is not covered by this license.

@@ -1,0 +1,17 @@
+﻿,Deney,Model,Varyant,Accuracy,Macro Precision,Macro Recall,Macro F1,Weighted F1,Eğitim süresi (s),Tahmin süresi (s)
+0,19 sınıf,Logistic Regression,Standart,0.6059,0.5256,0.5352,0.4623,0.6161,182.6219,1.156
+1,19 sınıf,Logistic Regression,Dengeli,0.5969,0.4898,0.5647,0.4291,0.6058,220.9828,0.9824
+2,19 sınıf,Decision Tree,Standart,0.5356,0.3574,0.4993,0.3604,0.5378,6.4944,0.7759
+3,19 sınıf,Decision Tree,Dengeli,0.5357,0.324,0.4927,0.333,0.5393,6.8687,0.8503
+4,19 sınıf,Random Forest,Standart,0.6,0.5289,0.5588,0.4366,0.6067,15.0299,15.4744
+5,19 sınıf,Random Forest,Dengeli,0.5937,0.439,0.5542,0.3923,0.5973,14.9282,12.8444
+6,19 sınıf,XGBoost,Standart,0.6061,0.504,0.5576,0.4276,0.6221,50.4804,23.1961
+7,19 sınıf,XGBoost,Dengeli,0.6018,0.4735,0.5565,0.3914,0.6121,50.436,24.023
+8,6 sınıf,Logistic Regression,Standart,0.7754,0.4618,0.6654,0.4589,0.8044,42.2421,0.816
+9,6 sınıf,Logistic Regression,Dengeli,0.7216,0.4516,0.6456,0.4166,0.7627,54.879,0.8333
+10,6 sınıf,Decision Tree,Standart,0.7366,0.4366,0.6297,0.4406,0.7644,6.274,0.6616
+11,6 sınıf,Decision Tree,Dengeli,0.6182,0.4172,0.5796,0.3471,0.6587,6.7969,0.6666
+12,6 sınıf,Random Forest,Standart,0.7943,0.4635,0.6755,0.4728,0.8174,13.3532,5.8536
+13,6 sınıf,Random Forest,Dengeli,0.7954,0.4649,0.6767,0.4729,0.8191,13.3054,5.8382
+14,6 sınıf,XGBoost,Standart,0.781,0.4589,0.67,0.4602,0.8078,15.6143,8.1548
+15,6 sınıf,XGBoost,Dengeli,0.7791,0.4608,0.6832,0.4607,0.8072,15.8775,8.0162

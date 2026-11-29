@@ -1,0 +1,7 @@
+﻿#,Kontrol,Değer,Durum,Gerekçe
+5,Sıfır varyanslı sütun sayısı,0,Geçti,Bilgi taşımayan sütunlar modelden çıkarılır
+6,|r| > 0.95 özellik çifti sayısı,6,Uyarı,Çoklu doğrusallık LR katsayılarını kararsızlaştırır; ağaç modelleri etkilenmez
+7,Standart sapma oranı (en büyük / en küçük),"132,314,122",Uyarı,Ölçek farkı LR için standardizasyonu gerektirir; ağaç modelleri ölçekten bağımsızdır
+8,Sınıf dengesizlik oranı (train / test),"27.1 / 2,025.1",Uyarı,Accuracy yanıltıcı olabilir; macro-F1 ve dengeli ağırlıklandırma kullanılır
+9,Train'de birebir bulunan test satırı oranı,5.55%,Uyarı,Yüksek oran test başarısını iyimser gösterebilir
+10,"KS > 0.2 olan (sınıf, özellik) oranı",25.0%,Uyarı,Aynı sınıfın train ve test dağılımı farklıysa genelleme zorlaşır

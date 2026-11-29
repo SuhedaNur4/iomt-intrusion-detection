@@ -1,0 +1,6 @@
+﻿,Train satırı,Test satırı,Logistic Regression (Standart),Logistic Regression (Dengeli),Decision Tree (Standart),Decision Tree (Dengeli),Random Forest (Standart),Random Forest (Dengeli),XGBoost (Standart),XGBoost (Dengeli)
+Recon-Ping_Sweep,739,186,0.5959,0.0221,0.4594,0.0048,0.6318,0.1565,0.4682,0.0185
+Recon-VulScan,2086,979,0.1376,0.1872,0.1405,0.016,0.1789,0.1029,0.1354,0.0688
+MQTT-Malformed_Data,4856,1737,0.0049,0.0068,0.0111,0.0084,0.0074,0.0086,0.0091,0.0092
+MQTT-DoS-Connect_Flood,12773,30942,0.0089,0.0072,0.0,0.0,0.0,0.0,0.0,0.0
+Recon-OS_Scan,14546,3091,0.0045,0.0125,0.0162,0.037,0.0319,0.0343,0.0217,0.0386

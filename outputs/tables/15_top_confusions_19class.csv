@@ -1,0 +1,11 @@
+﻿,Gerçek sınıf,Tahmin edilen sınıf,Oran
+0,Benign,ARP_Spoofing,0.8655
+1,Recon-OS_Scan,Recon-Port_Scan,0.7098
+2,MQTT-DoS-Connect_Flood,Recon-OS_Scan,0.6225
+3,MQTT-DDoS-Connect_Flood,MQTT-Malformed_Data,0.6029
+4,MQTT-Malformed_Data,ARP_Spoofing,0.5256
+5,Recon-VulScan,ARP_Spoofing,0.4402
+6,MQTT-DoS-Publish_Flood,MQTT-Malformed_Data,0.3929
+7,MQTT-DDoS-Connect_Flood,Recon-OS_Scan,0.3928
+8,Recon-Ping_Sweep,ARP_Spoofing,0.3763
+9,MQTT-DoS-Connect_Flood,MQTT-Malformed_Data,0.3452

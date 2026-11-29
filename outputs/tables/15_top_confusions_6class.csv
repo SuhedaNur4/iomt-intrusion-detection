@@ -1,0 +1,11 @@
+﻿,Gerçek sınıf,Tahmin edilen sınıf,Oran
+0,Benign,Spoofing,0.8472
+1,Spoofing,Recon,0.1833
+2,MQTT,Recon,0.1803
+3,DDoS,DoS,0.1761
+4,DoS,DDoS,0.1527
+5,Spoofing,MQTT,0.1379
+6,Benign,Recon,0.0929
+7,MQTT,Spoofing,0.066
+8,Benign,MQTT,0.0599
+9,Recon,Spoofing,0.0405

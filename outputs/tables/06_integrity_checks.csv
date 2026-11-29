@@ -1,0 +1,5 @@
+﻿#,Kontrol,Değer,Durum,Gerekçe
+1,Train ve test sınıf kümeleri aynı,19 / 19,Geçti,Tüm sınıflar test setinde değerlendirilebilmeli
+2,En küçük sınıfın train örnek sayısı,739,Geçti,3 katlı stratified CV için en az 30 örnek
+3,Kalan inf/NaN değer sayısı,0,Geçti,scikit-learn sonsuz ve eksik değer kabul etmez
+4,Sayısal olmayan özellik sayısı,0,Geçti,Algoritmalar sayısal girdi bekler

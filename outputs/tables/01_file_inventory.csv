@@ -1,0 +1,21 @@
+﻿,Train dosya sayısı,Test dosya sayısı
+ARP_Spoofing,1,1
+Benign,1,1
+MQTT-DDoS-Connect_Flood,1,1
+MQTT-DDoS-Publish_Flood,1,1
+MQTT-DoS-Connect_Flood,1,1
+MQTT-DoS-Publish_Flood,1,1
+MQTT-Malformed_Data,1,1
+Recon-OS_Scan,1,1
+Recon-Ping_Sweep,1,1
+Recon-Port_Scan,1,1
+Recon-VulScan,1,1
+TCP_IP-DDoS-ICMP,8,2
+TCP_IP-DDoS-SYN,4,1
+TCP_IP-DDoS-TCP,4,1
+TCP_IP-DDoS-UDP,8,2
+TCP_IP-DoS-ICMP,4,1
+TCP_IP-DoS-SYN,4,1
+TCP_IP-DoS-TCP,4,1
+TCP_IP-DoS-UDP,4,1
+TOPLAM,51,21
